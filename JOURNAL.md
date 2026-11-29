@@ -1,4 +1,7 @@
-Summary of preliminary prototyping:
+title: Tortuga Project Journal
+author: Cameron Emmert
+description: A thrust vector controlled rocket using a PID loop that is fed data by sensors on a custom avionics board.
+created_at: 11-28-2026 (I had a Google Doc log before, I just copied it over)
 
 March: Mostly working on initial research and doing some CAD work. I spent a lot of my time watching YouTube videos, including those from BPS.space, to figure out what thrust vectoring even is. I played around with some initial CAD, but only to understand how gimbals work. This was something that took me a while to figure out - how to layer servos to control separate axes and then integrate that into a design. I think I want to create my own PCB and manufacture it instead of using a protoboard. 
 
