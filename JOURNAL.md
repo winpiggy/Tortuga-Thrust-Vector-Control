@@ -193,6 +193,9 @@ Total time spent: 1 hour
 
 I worked on the software a bit more today. I'm pretty much finished up. I just have to fill in the linkage ratio math. I might do the exact geometry mathematically or just measure it. I had Claude review everything and fix a few bugs. It was super helpful in spotting some issues and helping guide me through parts of this software I didn't have any experience with, especially the bluetooth. I plan to work on building my Python skills so I can integrate machine learning later. This PID loop is more of a testing phase assuming that I will have time to integrate AI and perform more original research in aerospace. I may have to save that for next year if I don't have time though.
 
+<img width="1917" height="1090" alt="image" src="https://github.com/user-attachments/assets/b6a4613a-9035-41f9-86dd-f102296100c0" />
+
+
 Also, I think I finally solved the AV bay problem. I have the bottom blast bulkhead be removable and have a servo wire extension epoxied through.
 
 Total time spent: 2 hours
@@ -211,3 +214,10 @@ While reading Gymnasium documentation, I have started to grow an interest in rei
 
 
 Total time spent: 0.5 hours
+
+# 11/28/2026 - Finished PCB and worked on CAD 
+
+I think the PCB is finished. ERC and DRC come out clear. I had to change the HM-10 to a smaller Seed Studio XIAO ESP32C3 because of space constraints. I had to add a schottky diode because this board has a usb port. I will send this board to get manufactured as soon as possible. That will allow me to start doing more testing. Additionally, I made a CAD model of a new AV bay for this board and designed a system where the AV bay stays in place with two bolts and can be easily taken out. 
+
+
+Total time spent: 2 hours
