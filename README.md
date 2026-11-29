@@ -41,7 +41,7 @@ This repo contains the flight software, the flight computer PCB, and the design 
 - **Recovery:** parachute deployed by a flight-computer-fired pyro charge
 
 ### PCB
-The current flight computer PCB is built around breakout boards, with MOSFET pyro channels added. A bare-chip version is planned for later. Design files are in [`/hardware`](./hardware).
+The current flight computer PCB is built around breakout boards, with MOSFET pyro channels added. A bare-chip version is planned for later. Design files are in 
 
 ---
 
