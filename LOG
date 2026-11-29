@@ -2,20 +2,31 @@ Summary of preliminary prototyping:
 
 March: Mostly working on initial research and doing some CAD work. I spent a lot of my time watching YouTube videos, including those from BPS.space, to figure out what thrust vectoring even is. I played around with some initial CAD, but only to understand how gimbals work. This was something that took me a while to figure out - how to layer servos to control separate axes and then integrate that into a design. I think I want to create my own PCB and manufacture it instead of using a protoboard. 
 
+Total: 12 hours
+
 April: Started seriously researching how to design a PCB, and I finished my first thrust vector mount. I spent the majority of my time researching and doing CAD. I started to print out a few prototypes this month.
+
+Total: 16 hours
 
 May: I designed and ordered my PCB this month. It was kind of a pain because PCB Way sent me the wrong board. They were really nice about it, though, and shipped me the correct boards for free. Additionally, they let me keep the other order, which I used to practice soldering on PCBs. I haven’t assembled the boards yet, but they should be coming soon.
 
+Total: 23 hours
+
 June: Finally got my PCB this month. I was really excited to assemble and test it. I went ahead and assembled it, but there were many problems. I had pull-up resistors in series, which screwed up my sensors. I also had some blockage when trying to upload code to the Teensy with a data cable. I think I might have to redo the design, but I learned a ton this month.
+
+Total: 14 hours
 
 July: I was on vacation for most of July, so I didn’t get a ton of time to work on this project. I started to design the second iteration of the PCB and did some CAD work. I am starting to understand the amount of work that is needed for this. I am having issues with my thrust vector mount. I can have each servo move individually on one axis, but not on both at the same time. I am troubleshooting, but I still don’t know exactly what's going on. 
 
+Total: 3 hours
+
 August: I redesigned the Thrust Vector Mount, which will hopefully helpwith  the issues I have been having. I ordered and assembled the new version of the avionics board. This is still using breakout boards, but in the future I might do a board with raw chips. I haven’t started the software yet, but I am starting to take a look at PID and C++ concepts.
 
- September: I cut and drilled the airframe and perfected the second version of the Thrust Vector Mount. When I was troubleshooting the TVC mount, it crossed my mind that maybe I should buy a different type of battery. 450mAh 95C and 7.6v. It solved all of my issues, including my Teensy resetting. 
+Total: 20 hours
 
+September: I cut and drilled the airframe and perfected the second version of the Thrust Vector Mount. When I was troubleshooting the TVC mount, it crossed my mind that maybe I should buy a different type of battery. 450mAh 95C and 7.6v. It solved all of my issues, including my Teensy resetting. 
 
-
+Total: 11 hours
 
 
 
@@ -51,6 +62,8 @@ Which function is a boolean?
 apply the changes and add some comments so I understand, I need to fully understand this software
 (For the record, I rewrote the code myself; this was just to understand) - from me a few days later
 
+Total: 2 hours
+
 
 10/14/2026: 
 
@@ -67,6 +80,8 @@ review the entire software right now
 
 (Claude never changed my code)
 
+Total: 1.5 hours
+
 10/15/2026:
 
 I mostly worked on fixing a bunch of PID bugs, such as making sure my OOP to the PID section works and finishing my getters and setters for the PID class. I also started on the SD logging portion and created a baseline main.cpp with a basic setup and loop. The SD was pretty easy because I can use SDIO on the Teensy 4.1 instead of SPI for the communication, which leads to less complexity and faster logging time. I didn’t really use Claude, only for general programming questions that I could have googled and a couple of sections about syntax errors and debugging. 
@@ -80,13 +95,18 @@ I fixed many of the compilation errors and added some basic setup and empty loop
 
 should I move the PID coefficient to the public section of the PID class, they are read-only at the minute, which is an issue 
 
+Total: 1.5 hours
+
 10/21/2026:
 
 I didn’t work much on my project today, but an idea occurred to me that I need to write down somewhere. What if when on the pad, a machine learning library creates the “perfect” PID values. This would ensure a spot-on flight path without the risk of the AI running while the rocket is in the air. I am going to finish the simple version first and test it, then I might try this. It sounds very promising. I am going to learn more about Python and machine learning. It also gets rid of tedious tuning and Simulink. 
 
+Total: 0 hours
+
 10/22/2026: 
 
 I didn’t do too much today; I mostly researched how to build a good attitude estimator and created a pretty empty class with only some basic functions and updates, no math yet. I was having a little trouble getting data from the IMU class correctly into the attitude estimator part of the code without having overlapping variables and redundant declarations. I still think having an AI tuner is a good idea, but I am already having a lot of trouble with just normal PID, especially the quaternions portion I am currently working on, so I am going to hold off until I can get this to work. 
+
 
 Messages: 
 
@@ -97,63 +117,91 @@ What is the best way to structure my quaternion?
 
 (Claude didn’t rewrite the code)
 
+Total: 0.5 hours
+
 10/24/2026:
 
 Today I worked on a major engineering hurdle of this project. The ejection charge. I have to deal with it, and what seems to be the best solution is to vent it through the avionics bay so it can deploy the parachute. The biggest issue that arises with this is that the AV bay has to be perfectly sealed and at the same time removable. This means I need to add some form of a bulkhead beneath it, but I don’t have the weight budget. I might just use the other variant of the F15 motor (F-15-0). This would be fine with the SRC because it is basically the same thing, just without the ejection charge. 
- The other alternative is to vent the F-15-4 and use a pyro on top. This would mean two bulkheads, but my AV bay would be safe
+The other alternative is to vent the F-15-4 and use a pyro on top. This would mean two bulkheads, but my AV bay would be safe
+
+Total: 1 hour
 
 10/25/2026:
 
 I grinded a bunch on the software and it looks pretty good. My object-oriented approach makes everything easy to read, and it's super easy to add new functions. It is all tied together in main.cpp and organized by PlatformIO standards. I had a few issues working with quaternions and a Mahony filter, but I resolved them. I set up a time tracker to see how long I worked on the software, and it's currently sitting at 9 hours over the past couple of weeks. I think the solution to the hardware issue from yesterday is to have two bulkheads, one above and one below the AV bay, and then vent the ejection charge and trigger a pyro after apogee to deploy the parachute. The only issue is that my current avionics board doesn't have pyros, so I would have to redesign. I am also considering switching to raw chips instead of breakout boards if I do redesign. This would be a major step forward but also add complexity. I had AI look over the whole thing when I was done and review the structure of the software as a whole.
 
+
 Messages: 
 
 debug the software, is the object oriented approach correct. look over the entire architecture and down to small syntax errors and give me a summary on how to fix issues
 
-can you get rid of all the fixes that you made, I want to do the software manually and use AI as a tool to understand and write clean code by myself i
+can you get rid of all the fixes that you made, I want to do the software manually and use AI as a tool to understand and write clean code by myself 
 
+Total: 2.5 hours
 
 10/29/2026: 
 
-Today was all about working on my new PCB that includes pyros. I created a separate log for it because I am going to submit to Hack Club to get funding, but to summarize, I fixed a few overall issues with my previous design and started adding the MOSFET functionality. An issue I ran into was how to effectively separate the e-match power intake from critical components such as the microcontroller. I ended up wiring it directly from the battery so it doesn't run through the buck converter. The extra couple of volts is okay in this case. 
+Today was all about working on my new PCB that includes pyros. I created a separate log for it because I am going to submit to Hack Club (Grounded) to get funding, but to summarize, I fixed a few overall issues with my previous design and started adding the MOSFET functionality. An issue I ran into was how to effectively separate the e-match power intake from critical components such as the microcontroller. I ended up wiring it directly from the battery so it doesn't run through the buck converter. The extra couple of volts is okay in this case. 
+
+Total: 2 hours
 
 11/1/2026:
 
 I decided I want to also add a LoRa radio module for communication. I am using an Adafruit RFM95W breakout with 9 pins because of its availability and compatibility with the Arduino framework. This will allow me to digitally check systems before launch. An issue that I ran into was figuring out how to effectively integrate this into the software. I think I will just add another object in the software and make every write to the SD card also write to my laptop via the LoRa. I could just change the SD function to SD & LoRa functions. Then I would also have to write error messages through the LoRa and be able to access the buzzer for status checks when the board is inside the rocket. I had to make a custom schematic symbol because I couldn’t find any on SnapEDA. I also spent some time wiring up the module within the schematic and adding a couple of caps.
 
+Total: 1 hour
+
 11/4/2026:
 
 I think I finished my new schematic. For simplicity, I changed the LoRa module to a simple BLE-based HM-10. I don’t really need telemetry, and with BLE I can still easily arm the rocket from 10-30 meters away. I assigned all of the footprints to each symbol. This was a bit tedious, and I had to take a minute to research how to find the correct footprints within the KiCAD library and assign them. Next time, I will work on starting the layout. 
+
+Total: 1 hour
 
 11/8/2026:
 
 After finishing the schematic, I have now started the actual board layout. Today I only worked on the component layout; I didn’t wire any traces yet. It took a while to fit everything into my size constraints, and I will almost certainly redo or at least alter this initial layout as I start to add traces. The overall flow feels correct in this initial iteration, though. I had to take into account factors such as cap placement and the order of the MOSFET relative to other higher-voltage components such as the servos. 
 
+Total: 2 hours
+
 11/11/2026:
 
 Today was a big day where I worked on the PCB for like 3 hours. I just had to grind getting all the traces connected. I also created a ground plane in the second layer for all of my ground pins. I didn’t finish, but I made a ton of progress. A big issue that is still unresolved is that the necessary 3.3V line has to run past my Teensy 4.1 module, which blocks a bunch of data pins. I might have to redo the layout; I’m not sure yet. 
+
+Total: 2.5 hours
 
 11/12/20206:
 
 I finished the traces today. I kept the 3.3V line running past the Teensy, but I shifted it down, which ultimately let me route the wires through. I organized the traces so they look much cleaner and neater. I also did the via stitching. 
 
+Total: 1.5 hours
+
 11/14/2026:
 
 I fixed some issues with the power lines and had to move a couple of components to do this. The MPU6050 was cut off from power because of some data lines. Everything is looking pretty good, but I still need to make a CAD to double check clearance issues. 
 
+Total: 1 hour
+
 11/16/2026:
 
 Today was a software day. I debugged and fixed the indicator section of the code. To my embarrassment, the issue was I forgot to include the “Arduino.h” library in the header. This led to much frustration due to the amount of time I spent on the issue. I started working on the servo controller section of the software and ran into a couple of unexpected issues such as linkage ratios and servo delays. For now, I am just creating the class and creating some empty function shells for me to fill in later. I don’t have time to work through all the math right now. 
+
+Total: 1 hour
 
 11/19/2026:
 
 I worked on the software a bit more today. I’m pretty much finished up. I just have to fill in the linkage ratio math. I might do the exact geometry mathematically or just measure it. I had Claude review everything and fix a few bugs. It was super helpful in spotting some issues and helping guide me through parts of this software I didn’t have any experience with, especially the bluetooth. I plan to work on building my Python skills so I can integrate machine learning later. This PID loop is more of a testing phase assuming that I will have time to integrate AI and perform more original research in aerospace. I may have to save that for next year if I don’t have time though. 
 Also, I think I finally solved the AV bay problem. I have the bottom blast bulkhead be removable and have a servo wire extension epoxied through. 
 
+Total: 2 hours
+
 11/23/2026:
 
 Today I built the CAD model of my KiCad board. I had to import some components from SnapEDA and the rest were included. I did this mainly for clearance issues regarding the board itself and my AV bay CAD work. Things are looking pretty good for the moment, so I am just doing some last minute review before I send the model away to be printed. 
 
+Total: 1 hour
+
 11/25/2026:
 
 While reading Gymnasium documentation, I have started to grow an interest in reinforcement learning, especially its applications in robotics and rocketry. This could replace a PID controller because it can adapt to different situations such as a change in COG wind gusts mid-flight. Theoretically, if you have a good model, a fin could fall off and the rocket would correct itself. A PID controller could never do that. Still, I have to use a PID first though to confirm everything is working. 
+
+Total: 0.5 hours
