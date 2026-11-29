@@ -207,4 +207,7 @@ Total time spent: 1 hour
 
 While reading Gymnasium documentation, I have started to grow an interest in reinforcement learning, especially its applications in robotics and rocketry. This could replace a PID controller because it can adapt to different situations such as a change in COG wind gusts mid-flight. Theoretically, if you have a good model, a fin could fall off and the rocket would correct itself. A PID controller could never do that. Still, I have to use a PID first though to confirm everything is working.
 
+<img width="1837" height="1067" alt="image" src="https://github.com/user-attachments/assets/296e6ab3-d57b-4cf2-8854-ba6a3f328994" />
+
+
 Total time spent: 0.5 hours
