@@ -195,6 +195,10 @@ Total time spent: 2 hours
 
 I decided I want to also add a LoRa radio module for communication. I am using an Adafruit RFM95W breakout with 9 pins because of its availability and compatibility with the Arduino framework. This will allow me to digitally check systems before launch. An issue that I ran into was figuring out how to effectively integrate this into the software. I think I will just add another object in the software and make every write to the SD card also write to my laptop via the LoRa. I could just change the SD function to SD & LoRa functions. Then I would also have to write error messages through the LoRa and be able to access the buzzer for status checks when the board is inside the rocket. I had to make a custom schematic symbol because I couldn't find any on SnapEDA. I also spent some time wiring up the module within the schematic and adding a couple of caps.
 
+
+<img width="595" height="575" alt="image" src="https://github.com/user-attachments/assets/a4039a91-c11a-48e4-9b3e-3018993f9aaa" />
+
+
 Total time spent: 1 hour
 
 # 11/4/2026 – Finishing the Schematic (Switched to BLE)
